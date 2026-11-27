@@ -345,7 +345,7 @@ The report includes:
 
 ### Final Penetration Testing Report
 
-[Download Complete Penetration Testing Report](Penetration_Testing_Report.pdf)
+[Download Complete Penetration Testing Report](Networkwalks_Week4_Penetration%20Testing%20Report.pdf)
 
 **Milestone 4 Status: Completed**
 
